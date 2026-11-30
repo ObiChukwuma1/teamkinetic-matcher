@@ -1,0 +1,73 @@
+
+[
+  {
+    "id": 1,
+    "title": "Digital access buddy",
+    "description": "Support adults individually to get online and use everyday services",
+    "day": "Wednesday",
+    "time": "evening",
+    "mode": "online",
+    "distance_miles": null,
+    "requirements": []
+  },
+  {
+    "id": 2,
+    "title": "Community café host",
+    "description": "Welcome visitors and serve refreshments",
+    "day": "Tuesday",
+    "time": "daytime",
+    "mode": "in_person",
+    "distance_miles": 1,
+    "requirements": []
+  },
+  {
+    "id": 3,
+    "title": "Youth reading mentor",
+    "description": "Support young readers, one to one",
+    "day": "Thursday",
+    "time": "evening",
+    "mode": "in_person",
+    "distance_miles": 2,
+    "requirements": ["verified_safeguarding_clearance"]
+  },
+  {
+    "id": 4,
+    "title": "Food parcel packer",
+    "description": "Pack parcels alongside a small team",
+    "day": "Tuesday",
+    "time": "evening",
+    "mode": "in_person",
+    "distance_miles": 2,
+    "requirements": []
+  },
+  {
+    "id": 5,
+    "title": "Conversation partner",
+    "description": "Help adults practise English individually",
+    "day": "Monday",
+    "time": "evening",
+    "mode": "in_person",
+    "distance_miles": 5,
+    "requirements": []
+  },
+  {
+    "id": 6,
+    "title": "Form-filling volunteer",
+    "description": "Help people individually with online forms",
+    "day": "Thursday",
+    "time": "evening",
+    "mode": "in_person",
+    "distance_miles": null,
+    "requirements": []
+  },
+  {
+    "id": 7,
+    "title": "Digital skills facilitator",
+    "description": "Lead a group session on smartphone basics",
+    "day": "Friday",
+    "time": "evening",
+    "mode": "in_person",
+    "distance_miles": 1,
+    "requirements": []
+  }
+]
